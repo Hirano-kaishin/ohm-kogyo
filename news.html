@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お知らせ・ブログ | 株式会社オーム工業</title>
+  <meta name="description" content="株式会社オーム工業のお知らせ・ブログ一覧。3D測量・ICT施工・AI活用の最新情報、採用情報、施工実績レポートをカテゴリ別にご覧いただけます。">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer=""></script>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+      <div class="site-header__logo">
+        <a href="index.html" aria-label="ホームへ戻る">
+          <img src="assets/images/logo_8k6nir.jpg" alt="オメガ記号(Ω)を使ったシンボル＋英字略称のロゴ案" class="site-header__logo-img">
+        </a>
+      </div>
+      <nav class="site-nav" aria-label="グローバルナビゲーション">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a href="about.html" class="site-nav__link">会社情報</a></li>
+          <li class="site-nav__item"><a href="business.html" class="site-nav__link">事業内容</a></li>
+          <li class="site-nav__item"><a href="achievements.html" class="site-nav__link">施工実績</a></li>
+          <li class="site-nav__item"><a href="news.html" class="site-nav__link" aria-current="page">お知らせ</a></li>
+          <li class="site-nav__item"><a href="recruit.html" class="site-nav__link">採用情報</a></li>
+          <li class="site-nav__item"><a href="contact.html" class="site-nav__link site-nav__link--cta">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <button class="site-header__hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span class="site-header__hamburger-line"></span>
+        <span class="site-header__hamburger-line"></span>
+        <span class="site-header__hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero" style="position:relative; padding:clamp(80px,12vw,160px) 24px clamp(60px,8vw,100px); min-height:420px; display:flex; flex-direction:column; align-items:flex-start; justify-content:flex-end; background:#0d1f36; color:#fff; overflow:hidden;">
+      <img src="assets/images/hero_f0iazq.jpg" alt="3D測量・ICT建設機械を活用した最先端現場の全景" data-image-prompt="建設現場の上空からドローンで撮影した全景。夕方の光の中でICT建機が稼働しており、3D測量データのワイヤーフレームがオーバーレイ表示されているデジタルな雰囲気" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0.28;">
+      <div style="position:absolute; inset:0; background:linear-gradient(135deg, #0d1f36 60%, rgba(13,31,54,0.6) 100%);"></div>
+      <div style="position:relative; z-index:1; max-width:1180px; width:100%; margin:0 auto;">
+        <nav aria-label="breadcrumb" class="breadcrumb" style="margin-bottom:24px;">
+          <ol style="display:flex; gap:8px; list-style:none; padding:0; margin:0; font-size:0.82rem; color:rgba(255,255,255,0.65);">
+            <li><a href="index.html" style="color:rgba(255,255,255,0.65); text-decoration:none;">ホーム</a></li>
+            <li style="opacity:0.5;">/</li>
+            <li style="color:#fff;" aria-current="page">お知らせ・ブログ</li>
+          </ol>
+        </nav>
+        <p style="font-size:0.85rem; letter-spacing:0.18em; color:#4fa3e0; text-transform:uppercase; margin-bottom:12px; font-weight:700;">News &amp; Blog</p>
+        <h1 style="font-size:clamp(2rem,5vw,3.2rem); font-weight:900; line-height:1.2; margin:0 0 20px; letter-spacing:0.04em;">お知らせ・<wbr>ブログ</h1>
+        <p class="lead" style="font-size:clamp(0.95rem,1.8vw,1.12rem); line-height:1.9; max-width:600px; color:rgba(255,255,255,0.82); margin:0;">株式会社オーム工業の最新情報をお届けします。<wbr>3D測量・ICT施工・AI活用の取り組みや、<wbr>採用情報・施工実績レポートをカテゴリ別にご確認いただけます。</p>
+      </div>
+    </section>
+
+    <!-- ===== CATEGORY FILTER ===== -->
+    <section style="background:#f7f6f1; padding:32px 24px;">
+      <div style="max-width:1180px; margin:0 auto;">
+        <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
+          <span style="font-size:0.82rem; font-weight:700; color:#555; letter-spacing:0.1em; margin-right:8px;">カテゴリ：</span>
+          <a href="#all" style="display:inline-block; padding:8px 20px; background:#0d1f36; color:#fff; border-radius:999px; font-size:0.85rem; font-weight:700; text-decoration:none;">すべて</a>
+          <a href="#info" style="display:inline-block; padding:8px 20px; background:#fff; color:#0d1f36; border:2px solid #0d1f36; border-radius:999px; font-size:0.85rem; font-weight:700; text-decoration:none;">お知らせ</a>
+          <a href="#tech" style="display:inline-block; padding:8px 20px; background:#fff; color:#0d1f36; border:2px solid #0d1f36; border-radius:999px; font-size:0.85rem; font-weight:700; text-decoration:none;">技術情報</a>
+          <a href="#achievement" style="display:inline-block; padding:8px 20px; background:#fff; color:#0d1f36; border:2px solid #0d1f36; border-radius:999px; font-size:0.85rem; font-weight:700; text-decoration:none;">施工実績</a>
+          <a href="#recruit" style="display:inline-block; padding:8px 20px; background:#fff; color:#0d1f36; border:2px solid #0d1f36; border-radius:999px; font-size:0.85rem; font-weight:700; text-decoration:none;">採用情報</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED / PICKUP ===== -->
+    <section style="padding:clamp(60px,8vw,100px) 24px; background:#fff;" id="all">
+      <div style="max-width:1180px; margin:0 auto;">
+        <h2 style="font-size:clamp(1.3rem,3vw,1.8rem); font-weight:900; color:#0d1f36; border-left:5px solid #c8332b; padding-left:16px; margin:0 0 40px;">ピックアップ記事</h2>
+
+        <!-- Featured Article -->
+        <article id="news-1" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:0; border-radius:16px; overflow:hidden; box-shadow:0 8px 40px rgba(0,0,0,0.10); margin-bottom:60px;">
+          <div style="position:relative; min-height:300px; overflow:hidden;">
+            <img src="assets/images/case_study_0luvrr.jpg" alt="新規事業部スタッフ募集2025年度の記事メイン画像" data-image-prompt="若いエンジニアが3Dスキャナーを操作しながら笑顔で作業している建設現場の写真。背景には宮崎の青空と山並みが広がる" style="width:100%; height:100%; object-fit:cover; display:block; min-height:300px;">
+            <div style="position:absolute; top:16px; left:16px;">
+              <span style="background:#e74c3c; color:#fff; font-size:0.75rem; font-weight:700; padding:4px 12px; border-radius:999px; letter-spacing:0.08em;">採用情報</span>
+            </div>
+          </div>
+          <div style="padding:40px 36px; background:#fff; display:flex; flex-direction:column; justify-content:center;">
+            <time datetime="2025-04-10" style="font-size:0.82rem; color:#888; display:block; margin-bottom:12px; font-weight:600; letter-spacing:0.08em;">2025.04.10</time>
+            <h3 style="font-size:clamp(1.15rem,2.5vw,1.5rem); font-weight:900; color:#0d1f36; line-height:1.45; margin:0 0 16px;">2025年度 新規事業部スタッフ募集を<wbr>開始しました</h3>
+            <p style="font-size:0.95rem; line-height:1.85; color:#444; margin:0 0 24px;">株式会社オーム工業では、3D測量・ICT施工・AI活用を推進する新規事業部の仲間を積極募集しています。<wbr>建設の知識がゼロでも、ITやデジタル技術への好奇心があれば大歓迎。</p>
+            <p style="font-size:0.95rem; line-height:1.85; color:#444; margin:0 0 28px;">10代〜40代まで幅広い年齢層が活躍できる環境を整え、<wbr>国家資格の取得費用は全額会社が負担します。<wbr>えびの市内・UIターン歓迎。宮崎の建設DXを一緒に牽引しましょう。</p>
+            <ul class="icon-list" style="list-style:none; padding:0; margin:0 0 28px; display:flex; flex-direction:column; gap:8px;">
+              <li style="display:flex; gap:10px; align-items:flex-start;">
+                <span style="color:#c8332b; font-weight:700; font-size:1rem; line-height:1.5;">✓</span>
+                <span style="font-size:0.92rem; color:#333;">3D測量・点群処理オペレーター（未経験歓迎）</span>
+              </li>
+              <li style="display:flex; gap:10px; align-items:flex-start;">
+                <span style="color:#c8332b; font-weight:700; font-size:1rem; line-height:1.5;">✓</span>
+                <span style="font-size:0.92rem; color:#333;">ICT建設機械オペレーター（免許あり優遇）</span>
+              </li>
+              <li style="display:flex; gap:10px; align-items:flex-start;">
+                <span style="color:#c8332b; font-weight:700; font-size:1rem; line-height:1.5;">✓</span>
+                <span style="font-size:0.92rem; color:#333;">AI・データ解析担当（建設知識不要・ITスキル歓迎）</span>
+              </li>
+            </ul>
+            <a href="recruit.html" style="display:inline-block; padding:14px 32px; background:#c8332b; color:#fff; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.92rem; align-self:flex-start;">採用情報を詳しく見る →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== NEWS LIST (Recent 2025) ===== -->
+    <section style="background:#f7f6f1; padding:clamp(60px,8vw,100px) 24px;" class="bg-alt">
+      <div style="max-width:1180px; margin:0 auto;">
+        <h2 style="font-size:clamp(1.3rem,3vw,1.8rem); font-weight:900; color:#0d1f36; border-left:5px solid #c8332b; padding-left:16px; margin:0 0 48px;">最新のお知らせ</h2>
+
+        <!-- News Grid Cards -->
+        <div class="cards-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:28px; margin-bottom:60px;">
+
+          <!-- Card: news-2 -->
+          <article id="news-2" class="card" style="background:#fff; border-radius:14px; padding:0; box-shadow:0 4px 20px rgba(0,0,0,0.06); display:flex; flex-direction:column; overflow:hidden;">
+            <div style="position:relative; overflow:hidden; height:200px;">
+              <img src="assets/images/hero_kx3p3w.jpg" alt="3D測量サービス熊本県エリア拡大のニュース画像" data-image-prompt="ドローンが上空を飛行しながら熊本県の田園地帯をスキャンしている空撮写真。広大な緑の平野が広がりICT技術の活用を感じさせる" style="width:100%; height:100%; object-fit:cover; display:block; transition:transform 0.3s;">
+              <div style="position:absolute; top:12px; left:12px;">
+                <span style="background:#2980b9; color:#fff; font-size:0.72rem; font-weight:700; padding:3px 10px; border-radius:999px;">お知らせ</span>
+              </div>
+            </div>
+            <div style="padding:24px 24px 28px; display:flex; flex-direction:column; flex:1;">
+              <time datetime="2025-03-20" style="font-size:0.78rem; color:#999; display:block; margin-bottom:10px; font-weight:600;">2025.03.20</time>
+              <h3 style="font-size:1.05rem; font-weight:800; color:#0d1f36; line-height:1.5; margin:0 0 12px;">3D測量サービスの対応エリアを<wbr>熊本県全域に拡大</h3>
+              <p style="font-size:0.88rem; line-height:1.8; color:#555; margin:0 0 20px; flex:1;">これまで宮崎・鹿児島を中心に展開してきた3Dレーザースキャン・UAV測量サービスの対応エリアを、2025年3月より熊本県全域に拡大しました。<wbr>九州南部の広域インフラ整備・維持管理のご相談を承ります。</p>
+              <a href="#news-2-detail" style="font-size:0.85rem; font-weight:700; color:#c8332b; text-decoration:none;">続きを読む →</a>
+            </div>
+          </article>
+
+          <!-- Card: news-3 -->
+          <article id="news-3" class="card" style="background:#fff; border-radius:14px; padding:0; box-shadow:0 4px 20px rgba(0,0,0,0.06); display:flex; flex-direction:column; overflow:hidden;">
+            <div style="position:relative; overflow:hidden; height:200px;">
+              <img src="assets/images/other_aqhhad.jpg" alt="えびの市河川護岸ICT施工完了のニュース画像" data-image-prompt="宮崎県えびの市の河川護岸改良工事が完了した現場の写真。新しいコンクリート護岸が整然と並び、後方には霧島連山が見える清々しい青空の日" style="width:100%; height:100%; object-fit:cover; display:block;">
+              <div style="position:absolute; top:12px; left:12px;">
+                <span style="background:#27ae60; color:#fff; font-size:0.72rem; font-weight:700; padding:3px 10px; border-radius:999px;">施工実績</span>
+              </div>
+            </div>
+            <div style="padding:24px 24px 28px; display:flex; flex-direction:column; flex:1;">
+              <time datetime="2025-02-15" style="font-size:0.78rem; color:#999; display:block; margin-bottom:10px; font-weight:600;">2025.02.15</time>
+              <h3 style="font-size:1.05rem; font-weight:800; color:#0d1f36; line-height:1.5; margin:0 0 12px;">えびの市発注・河川護岸改良工事の<wbr>ICT施工が完了</h3>
+              <p style="font-size:0.88rem; line-height:1.8; color:#555; margin:0 0 20px; flex:1;">地上型3Dレーザースキャナーによる初期測量からICT建機による施工まで、一貫したデジタルワークフローを実現。<wbr>変状箇所の検出はAI自動判定を採用し、従来比40%の維持管理コスト削減を達成しました。</p>
+              <a href="achievements.html#case-2" style="font-size:0.85rem; font-weight:700; color:#c8332b; text-decoration:none;">施工事例を見る →</a>
+            </div>
+          </article>
+
+          <!-- Card: news-4 -->
+          <article id="news-4" class="card" style="background:#fff; border-radius:14px; padding:0; box-shadow:0 4px 20px rgba(0,0,0,0.06); display:flex; flex-direction:column; overflow:hidden;">
+            <div style="position:relative; overflow:hidden; height:200px;">
+              <img src="assets/images/hero_him5qf.jpg" alt="2025年新年挨拶のニュース画像" data-image-prompt="えびの市の夜明けの空に朝日が昇る風景。霧島連山のシルエットと建設機械のクレーンが新年の清々しい朝を演出している" style="width:100%; height:100%; object-fit:cover; display:block;">
+              <div style="position:absolute; top:12px; left:12px;">
+                <span style="background:#2980b9; color:#fff; font-size:0.72rem; font-weight:700; padding:3px 10px; border-radius:999px;">お知らせ</span>
+              </div>
+            </div>
+            <div style="padding:24px 24px 28px; display:flex; flex-direction:column; flex:1;">
+              <time datetime="2025-01-08" style="font-size:0.78rem; color:#999; display:block; margin-bottom:10px; font-weight:600;">2025.01.08</time>
+              <h3 style="font-size:1.05rem; font-weight:800; color:#0d1f36; line-height:1.5; margin:0 0 12px;">新年のご挨拶および<wbr>2025年の営業開始について</h3>
+              <p style="font-size:0.88rem; line-height:1.8; color:#555; margin:0 0 20px; flex:1;">謹んで新春のお慶びを申し上げます。2025年は3D測量・ICT施工・AI活用の三本柱をさらに強化し、宮崎県内外の建設DXを力強く推進してまいります。<wbr>本年も株式会社オーム工業をよろしくお願いいたします。</p>
+              <a href="#news-4-detail" style="font-size:0.85rem; font-weight:700; color:#c8332b; text-decoration:none;">続きを読む →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED ARTICLE DETAIL: news-2-detail ===== -->
+    <section style="background:#fff; padding:clamp(60px,8vw,100px) 24px;">
+      <div style="max-width:1180px; margin:0 auto;">
+        <h2 style="font-size:clamp(1.3rem,3vw,1.8rem); font-weight:900; color:#0d1f36; border-left:5px solid #c8332b; padding-left:16px; margin:0 0 48px;">技術情報・現場レポート</h2>
+
+        <!-- two-col layout -->
+        <div class="two-col" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:56px; align-items:center; margin-bottom:72px;" id="news-2-detail">
+          <div>
+            <span style="background:#0d1f36; color:#4fa3e0; font-size:0.78rem; font-weight:700; padding:4px 12px; border-radius:4px; letter-spacing:0.1em; display:inline-block; margin-bottom:16px;">技術情報 — 2025.03.20</span>
+            <h3 style="font-size:clamp(1.2rem,2.5vw,1.6rem); font-weight:900; color:#0d1f36; line-height:1.4; margin:0 0 20px;">熊本県エリア対応開始：<wbr>3D測量の新フロンティアへ</h3>
+            <p style="font-size:0.96rem; line-height:1.9; color:#444; margin:0 0 16px;">2025年3月をもって、当社の3Dレーザースキャン・UAVドローン測量サービスの対応エリアを熊本県全域へと正式に拡大しました。<wbr>宮崎・鹿児島に続く第三のエリアとして、九州南部の建設DXをさらに加速させます。</p>
+            <p style="font-size:0.96rem; line-height:1.9; color:#444; margin:0 0 24px;">熊本県内では道路改良・ダム管理・農地整備など幅広いインフラ整備が進行中です。<wbr>当社の3D点群処理とAI解析技術を組み合わせることで、<wbr>設計から施工・維持管理まで一貫したデジタルワークフローをご提供できます。</p>
+            <ul class="icon-list" style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:10px;">
+              <li style="display:flex; gap:10px; align-items:flex-start;">
+                <span style="color:#0d1f36; font-weight:700; font-size:1rem; line-height:1.6; flex-shrink:0;">📡</span>
+                <span style="font-size:0.92rem; color:#333; line-height:1.7;">地上型レーザースキャン：精度±3mm クラスの点群取得</span>
+              </li>
+              <li style="display:flex; gap:10px; align-items:flex-start;">
+                <span style="color:#0d1f36; font-weight:700; font-size:1rem; line-height:1.6; flex-shrink:0;">🚁</span>
+                <span style="font-size:0.92rem; color:#333; line-height:1.7;">UAVドローン測量：広域地形の高速3Dデータ化</span>
+              </li>
+              <li style="display:flex; gap:10px; align-items:flex-start;">
+                <span style="color:#0d1f36; font-weight:700; font-size:1rem; line-height:1.6; flex-shrink:0;">🤖</span>
+                <span style="font-size:0.92rem; color:#333; line-height:1.7;">AI自動処理：土量計算・変状検出・出来形確認を自動化</span>
+              </li>
+              <li style="display:flex; gap:10px; align-items:flex-start;">
+                <span style="color:#0d1f36; font-weight:700; font-size:1rem; line-height:1.6; flex-shrink:0;">📊</span>
+                <span style="font-size:0.92rem; color:#333; line-height:1.7;">デジタルツイン連携：リアルタイム進捗の可視化・報告</span>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <img src="assets/images/hero_kx3p3w.jpg" alt="熊本県エリアでの3D測量サービス展開イメージ" data-image-prompt="熊本県の広大な農地や丘陵地帯の上空をドローンが飛行しながら3D測量を行っている空撮写真。地形データのワイヤーフレームが画面の一部にオーバーレイされているデジタル合成写真" class="section-img" style="width:100%; border-radius:16px; box-shadow:0 12px 48px rgba(0,0,0,0.14); display:block; object-fit:cover; max-height:420px;">
+          </div>
+        </div>
+
+        <!-- Stats Row -->
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:24px; margin-bottom:72px; background:#f7f6f1; border-radius:16px; padding:40px 32px;">
+          <div class="stat-card" style="text-align:center; padding:16px;">
+            <strong class="stat-number" style="font-size:clamp(2.5rem,6vw,3.6rem); font-weight:900; color:#c8332b; display:block; line-height:1;">3</strong>
+            <span class="stat-label" style="font-size:0.88rem; color:#555; display:block; margin-top:8px; font-weight:600;">対応県</span>
+            <span style="font-size:0.78rem; color:#888; display:block; margin-top:4px;">宮崎・鹿児島・熊本</span>
+          </div>
+          <div class="stat-card" style="text-align:center; padding:16px;">
+            <strong class="stat-number" style="font-size:clamp(2.5rem,6vw,3.6rem); font-weight:900; color:#c8332b; display:block; line-height:1;">120<span style="font-size:1.5rem;">+</span></strong>
+            <span class="stat-label" style="font-size:0.88rem; color:#555; display:block; margin-top:8px; font-weight:600;">ICT・3D測量案件</span>
+            <span style="font-size:0.78rem; color:#888; display:block; margin-top:4px;">累計対応実績（2025年時点）</span>
+          </div>
+          <div class="stat-card" style="text-align:center; padding:16px;">
+            <strong class="stat-number" style="font-size:clamp(2.5rem,6vw,3.6rem); font-weight:900; color:#c8332b; display:block; line-height:1;">40<span style="font-size:1.5rem;">%</span></strong>
+            <span class="stat-label" style="font-size:0.88rem; color:#555; display:block; margin-top:8px; font-weight:600;">コスト削減実績</span>
+            <span style="font-size:0.78rem; color:#888; display:block; margin-top:4px;">維持管理費（AI活用事例）</span>
+          </div>
+          <div class="stat-card" style="text-align:center; padding:16px;">
+            <strong class="stat-number" style="font-size:clamp(2.5rem,6vw,3.6rem); font-weight:900; color:#c8332b; display:block; line-height:1;">30<span style="font-size:1.5rem;">年</span></strong>
+            <span class="stat-label" style="font-size:0.88rem; color:#555; display:block; margin-top:8px; font-weight:600;">地域施工の実績</span>
+            <span style="font-size:0.78rem; color:#888; display:block; margin-top:4px;">地域密着×最先端技術</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== BLOG: AI活用レポート ===== -->
+    <section id="news-5" style="background:#f7f6f1; padding:clamp(60px,8vw,100px) 24px;" class="bg-alt">
+      <div style="max-width:1180px; margin:0 auto;">
+        <h2 style="font-size:clamp(1.3rem,3vw,1.8rem); font-weight:900; color:#0d1f36; border-left:5px solid #c8332b; padding-left:16px; margin:0 0 48px;">技術ブログ：AI活用の最前線</h2>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:48px; align-items:start;">
+
+          <!-- Blog Article Main -->
+          <div style="grid-column:span 2; background:#fff; border-radius:16px; overflow:hidden; box-shadow:0 4px 24px rgba(0,0,0,0.07);">
+            <img src="assets/images/other_aqhhad.jpg" alt="AI土量管理システム導入事例のブログ画像" data-image-prompt="PCモニターにAI解析の土量データやグラフが映し出されている様子。手前には建設現場の帽子とタブレットが置いてあり、デジタルと現場の融合を表現している" style="width:100%; height:260px; object-fit:cover; display:block;">
+            <div style="padding:36px 36px 40px;">
+              <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:16px;">
+                <span style="background:#27ae60; color:#fff; font-size:0.72rem; font-weight:700; padding:3px 10px; border-radius:999px;">施工実績</span>
+                <span style="background:#f0f4f8; color:#0d1f36; font-size:0.72rem; font-weight:700; padding:3px 10px; border-radius:999px;">AI活用</span>
+              </div>
+              <time datetime="2024-11-22" style="font-size:0.78rem; color:#999; display:block; margin-bottom:12px; font-weight:600;">2024.11.22</time>
+              <h3 style="font-size:clamp(1.1rem,2.2vw,1.45rem); font-weight:900; color:#0d1f36; line-height:1.45; margin:0 0 20px;">【事例レポート】AI土量管理システムで<wbr>週次計測を完全自動化 ─ 鹿児島県内 宅地造成工事</h3>
+              <p style="font-size:0.95rem; line-height:1.9; color:#444; margin:0 0 16px;">鹿児島県内での宅地造成工事において、ドローン空撮データとAI解析を組み合わせた独自の土量管理システムを本格導入しました。<wbr>従来は熟練測量士が2〜3日かけて行っていた週次の出来形計測を、<wbr>ドローン飛行45分＋AI処理2時間で完結させることに成功しています。</p>
+              <p style="font-size:0.95rem; line-height:1.9; color:#444; margin:0 0 24px;">施主へのリアルタイム進捗報告もダッシュボード経由でWeb共有できるため、<wbr>現場から離れた場所にいる施主担当者がスマートフォンで最新の土工進捗を確認できます。<wbr>これにより対面報告会議の回数を月2回から月1回に削減し、<wbr>両者の時間コストを大幅に圧縮することができました。</p>
+
+              <!-- Process Steps -->
+              <ol class="process-steps" style="list-style:none; padding:0; margin:0 0 28px; display:flex; flex-direction:column; gap:12px;">
+                <li style="padding:20px 20px 20px 72px; position:relative; background:#f7f6f1; border-radius:10px;">
+                  <span class="step-num" style="position:absolute; left:16px; top:50%; transform:translateY(-50%); background:#c8332b; color:#fff; width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:0.82rem;">01</span>
+                  <h4 style="font-size:0.92rem; font-weight:800; color:#0d1f36; margin:0 0 4px;">UAVドローンで空撮・点群データ取得</h4>
+                  <p style="font-size:0.85rem; color:#555; margin:0; line-height:1.7;">現場全域を45分でスキャン完了。RTK補正で精度を確保。</p>
+                </li>
+                <li style="padding:20px 20px 20px 72px; position:relative; background:#f7f6f1; border-radius:10px;">
+                  <span class="step-num" style="position:absolute; left:16px; top:50%; transform:translateY(-50%); background:#c8332b; color:#fff; width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:0.82rem;">02</span>
+                  <h4 style="font-size:0.92rem; font-weight:800; color:#0d1f36; margin:0 0 4px;">AI処理で土量・出来形を自動算出</h4>
+                  <p style="font-size:0.85rem; color:#555; margin:0; line-height:1.7;">点群データをクラウド処理。設計値との差分を自動検出・ハイライト。</p>
+                </li>
+                <li style="padding:20px 20px 20px 72px; position:relative; background:#f7f6f1; border-radius:10px;">
+                  <span class="step-num" style="position:absolute; left:16px; top:50%; transform:translateY(-50%); background:#c8332b; color:#fff; width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:0.82rem;">03</span>
+                  <h4 style="font-size:0.92rem; font-weight:800; color:#0d1f36; margin:0 0 4px;">ダッシュボードで施主・監督官庁へ即時共有</h4>
+                  <p style="font-size:0.85rem; color:#555; margin:0; line-height:1.7;">Webダッシュボード上でリアルタイム進捗・帳票自動生成・PDF出力まで完結。</p>
+                </li>
+              </ol>
+              <a href="achievements.html#case-3" style="display:inline-block; padding:12px 28px; background:#0d1f36; color:#fff; border-radius:999px; font-weight:700; text-decoration:none; font-size:0.88rem;">施工実績ページで詳細を見る →</a>
+            </div>
+          </div>
+
+          <!-- Side Mini Articles -->
+          <div style="display:flex; flex-direction:column; gap:24px;">
+            <article style="background:#fff; border-radius:14px; padding:24px; box-shadow:0 4px 16px rgba(0,0,0,0.06);">
+              <span style="background:#8e44ad; color:#fff; font-size:0.7rem; font-weight:700; padding:3px 10px; border-radius:999px; display:inline-block; margin-bottom:10px;">技術情報</span>
+              <time style="font-size:0.75rem; color:#999; display:block; margin-bottom:8px; font-weight:600;">2024.10.05</time>
+              <h4 style="font-size:0.98rem; font-weight:800; color:#0d1f36; line-height:1.5; margin:0 0 10px;">マシンコントロール搭載ブルドーザーの現場導入レポート</h4>
+              <p style="font-size:0.85rem; line-height:1.75; color:#555; margin:0 0 14px;">3D設計データと連携したICT建機の自動整地システムを初運用。オペレーターの技量によらず均一な精度を実現した現場の声をレポートします。</p>
+              <a href="achievements.html" style="font-size:0.82rem; font-weight:700; color:#c8332b; text-decoration:none;">詳細を見る →</a>
+            </article>
+
+            <article style="background:#fff; border-radius:14px; padding:24px; box-shadow:0 4px 16px rgba(0,0,0,0.06);">
+              <span style="background:#e67e22; color:#fff; font-size:0.7rem; font-weight:700; padding:3px 10px; border-radius:999px; display:inline-block; margin-bottom:10px;">採用情報</span>
+              <time style="font-size:0.75rem; color:#999; display:block; margin-bottom:8px; font-weight:600;">2024.09.15</time>
+              <h4 style="font-size:0.98rem; font-weight:800; color:#0d1f36; line-height:1.5; margin:0 0 10px;">20代で3D測量士になった社員インタビュー</h4>
+              <p style="font-size:0.85rem; line-height:1.75; color:#555; margin:0 0 14px;">「建設は全く未経験だった」という若手社員が入社1年でドローン測量を独り立ちするまでの成長ストーリーをご紹介します。</p>
+              <a href="recruit.html" style="font-size:0.82rem; font-weight:700; color:#c8332b; text-decoration:none;">採用情報を見る →</a>
+            </article>
+
+            <article style="background:#fff; border-radius:14px; padding:24px; box-shadow:0 4px 16px rgba(0,0,0,0.06);">
+              <span style="background:#16a085; color:#fff; font-size:0.7rem; font-weight:700; padding:3px 10px; border-radius:999px; display:inline-block; margin-bottom:10px;">技術情報</span>
+              <time style="font-size:0.75rem; color:#999; display:block; margin-bottom:8px; font-weight:600;">2024.08.20</time>
+              <h4 style="font-size:0.98rem; font-weight:800; color:#0d1f36; line-height:1.5; margin:0 0 10px;">デジタルツインとは？建設現場での活用事例解説</h4>
+              <p style="font-size:0.85rem; line-height:1.75; color:#555; margin:0 0 14px;">3D点群データをもとに現場をまるごとデジタル化する「デジタルツイン」。オーム工業がどう現場で活かしているかをわかりやすく解説します。</p>
+              <a href="business.html#ai" style="font-size:0.82rem; font-weight:700; color:#c8332b; text-decoration:none;">事業内容を見る →</a>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA BAND ===== -->
+    <section class="cta-band" style="background:#0d1f36; color:#fff; padding:clamp(60px,8vw,100px) 24px; text-align:center;">
+      <div style="max-width:720px; margin:0 auto;">
+        <p style="font-size:0.85rem; letter-spacing:0.15em; color:#4fa3e0; margin:0 0 12px; font-weight:700; text-transform:uppercase;">Join Our Team</p>
+        <h2 style="font-size:clamp(1.5rem,4vw,2.4rem); font-weight:900; margin:0 0 20px; line-height:1.35;">AIと建設の交差点で、<wbr>あなたのキャリアを始めよう</h2>
+        <p style="font-size:1rem; line-height:1.9; color:rgba(255,255,255,0.8); margin:0 0 12px;">10代〜40代、建設未経験・IT初心者でも大丈夫。<wbr>宮崎・えびの市を拠点に、日本の建設DXを牽引する仲間を募集中です。</p>
+        <p style="font-size:0.92rem; line-height:1.8; color:rgba(255,255,255,0.65); margin:0 0 32px;">国家資格取得費用全額サポート・OJT研修制度・UIターン歓迎</p>
+        <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
+          <a href="recruit.html" class="btn-cta" style="display:inline-block; padding:16px 40px; background:#c8332b; color:#fff; border-radius:999px; font-weight:800; text-decoration:none; font-size:1rem; letter-spacing:0.04em;">採用情報を見る</a>
+          <a href="contact.html" style="display:inline-block; padding:16px 40px; background:transparent; color:#fff; border:2px solid rgba(255,255,255,0.5); border-radius:999px; font-weight:700; text-decoration:none; font-size:1rem;">お問い合わせ</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section style="background:#fff; padding:clamp(60px,8vw,100px) 24px;">
+      <div style="max-width:800px; margin:0 auto;">
+        <h2 style="font-size:clamp(1.3rem,3vw,1.8rem); font-weight:900; color:#0d1f36; border-left:5px solid #c8332b; padding-left:16px; margin:0 0 12px;">よくある質問</h2>
+        <p style="font-size:0.92rem; color:#666; margin:0 0 40px; padding-left:21px;">3D測量・ICT施工・採用に関するよくいただくご質問にお答えします</p>
+
+        <details class="faq-item" style="border-bottom:1px solid #e8e8e8; margin-bottom:0;" open="">
+          <summary style="display:flex; justify-content:space-between; align-items:center; padding:24px 4px; cursor:pointer; font-weight:700; font-size:1.02rem; color:#0d1f36; list-style:none; gap:16px;">
+            <span>Q. 3D測量・UAV測量はどのような工事で活用できますか？</span>
+            <span style="flex-shrink:0; font-size:1.4rem; color:#c8332b;">＋</span>
+          </summary>
+          <div class="faq-answer" style="padding:0 4px 24px; font-size:0.94rem; line-height:1.9; color:#444;">
+            道路・河川・ダム・宅地造成・農地整備・トンネルなど、土木工事全般に対応しています。<wbr>特に広域の地形把握が必要な案件や、維持管理で変状を定期的に検出したい構造物の計測に強みを発揮します。<wbr>まずはお気軽にご相談ください。
+          </div>
+        </details>
+
+        <details class="faq-item" style="border-bottom:1px solid #e8e8e8; margin-bottom:0;">
+          <summary style="display:flex; justify-content:space-between; align-items:center; padding:24px 4px; cursor:pointer; font-weight:700; font-size:1.02rem; color:#0d1f36; list-style:none; gap:16px;">
+            <span>Q. 熊本県内の現場でも対応可能ですか？</span>
+            <span style="flex-shrink:0; font-size:1.4rem; color:#c8332b;">＋</span>
+          </summary>
+          <div class="faq-answer" style="padding:0 4px 24px; font-size:0.94rem; line-height:1.9; color:#444;">
+            はい、2025年3月より熊本県全域に対応エリアを拡大しました。<wbr>宮崎・鹿児島・熊本の3県にわたり、3D測量・UAVドローン測量・AI解析サービスをご提供しています。<wbr>遠距離の現場も出張対応いたしますので、お問い合わせフォームよりご連絡ください。
+          </div>
+        </details>
+
+        <details class="faq-item" style="border-bottom:1px solid #e8e8e8; margin-bottom:0;">
+          <summary style="display:flex; justify-content:space-between; align-items:center; padding:24px 4px; cursor:pointer; font-weight:700; font-size:1.02rem; color:#0d1f36; list-style:none; gap:16px;">
+            <span>Q. 建設業の経験がなくても採用してもらえますか？</span>
+            <span style="flex-shrink:0; font-size:1.4rem; color:#c8332b;">＋</span>
+          </summary>
+          <div class="faq-answer" style="padding:0 4px 24px; font-size:0.94rem; line-height:1.9; color:#444;">
+            はい、新規事業部では建設業未経験の方を積極採用しています。<wbr>AIやITに興味があれば10代からでも挑戦できます。<wbr>入社後はOJT制度で先輩社員が丁寧に指導し、国家資格（測量士補・施工管理技士など）の取得費用は全額会社が負担します。<wbr>詳細は採用情報ページをご確認ください。
+          </div>
+        </details>
+
+        <details class="faq-item" style="border-bottom:1px solid #e8e8e8; margin-bottom:0;">
+          <summary style="display:flex; justify-content:space-between; align-items:center; padding:24px 4px; cursor:pointer; font-weight:700; font-size:1.02rem; color:#0d1f36; list-style:none; gap:16px;">
+            <span>Q. ICT施工の導入コストはどのくらいかかりますか？</span>
+            <span style="flex-shrink:0; font-size:1.4rem; color:#c8332b;">＋</span>
+          </summary>
+          <div class="faq-answer" style="padding:0 4px 24px; font-size:0.94rem; line-height:1.9; color:#444;">
+            案件規模・工種・導入範囲によって大きく異なります。<wbr>初期の3Dデータ取得コストは従来測量とほぼ同等で、AI処理・ICT建機連携の費用はご契約内容に応じて柔軟にお見積もりします。<wbr>国土交通省のi-Construction推進補助制度が活用できる場合もありますので、<wbr>まずはご相談ください。
+          </div>
+        </details>
+
+        <details class="faq-item" style="margin-bottom:0;">
+          <summary style="display:flex; justify-content:space-between; align-items:center; padding:24px 4px; cursor:pointer; font-weight:700; font-size:1.02rem; color:#0d1f36; list-style:none; gap:16px;">
+            <span>Q. えびの市以外からの転職・UIターンは可能ですか？</span>
+            <span style="flex-shrink:0; font-size:1.4rem; color:#c8332b;">＋</span>
+          </summary>
+          <div class="faq-answer" style="padding:0 4px 24px; font-size:0.94rem; line-height:1.9; color:#444;">
+            歓迎しています。えびの市・宮崎県へのIターン・UIターンを積極支援しており、<wbr>住居についての情報提供など転居サポートも行っています。<wbr>地方移住と最先端技術の習得を同時に叶えたい方は、ぜひ採用情報ページからご応募ください。
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIAL ===== -->
+    <section style="background:#f7f6f1; padding:clamp(60px,8vw,100px) 24px;" class="bg-alt">
+      <div style="max-width:1180px; margin:0 auto;">
+        <h2 style="font-size:clamp(1.3rem,3vw,1.8rem); font-weight:900; color:#0d1f36; border-left:5px solid #c8332b; padding-left:16px; margin:0 0 48px;">社員の声</h2>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:28px;">
+
+          <blockquote class="quote-card" style="background:#fff; padding:36px 32px; border-left:4px solid #c8332b; font-size:1.02rem; line-height:1.85; border-radius:0 12px 12px 0; box-shadow:0 4px 20px rgba(0,0,0,0.06); margin:0; position:relative;">
+            <span style="position:absolute; top:16px; left:20px; font-size:4rem; color:#c8332b; opacity:0.15; line-height:1; font-family:serif;">"</span>
+            <p style="font-size:0.96rem; line-height:1.9; color:#333; margin:0 0 20px; position:relative; z-index:1;">文系出身でプログラミングもほぼ未経験でしたが、入社6ヶ月でドローン操縦と点群処理を習得できました。<wbr>先輩が丁寧に教えてくれる環境で、毎日が学びの連続です。</p>
+            <cite style="display:block; font-size:0.84rem; color:#666; font-style:normal; font-weight:700;">— 入社1年目 / AI・データ解析担当（24歳）</cite>
+          </blockquote>
+
+          <blockquote class="quote-card" style="background:#fff; padding:36px 32px; border-left:4px solid #0d1f36; font-size:1.02rem; line-height:1.85; border-radius:0 12px 12px 0; box-shadow:0 4px 20px rgba(0,0,0,0.06); margin:0; position:relative;">
+            <span style="position:absolute; top:16px; left:20px; font-size:4rem; color:#0d1f36; opacity:0.1; line-height:1; font-family:serif;">"</span>
+            <p style="font-size:0.96rem; line-height:1.9; color:#333; margin:0 0 20px; position:relative; z-index:1;">大阪から宮崎へUIターンして入社しました。<wbr>えびの市の自然豊かな環境で働きながら、最先端のICT建機を操れるのは他の会社ではなかなかない経験です。</p>
+            <cite style="display:block; font-size:0.84rem; color:#666; font-style:normal; font-weight:700;">— 入社2年目 / ICT建設機械オペレーター（31歳）</cite>
+          </blockquote>
+
+          <blockquote class="quote-card" style="background:#fff; padding:36px 32px; border-left:4px solid #27ae60; font-size:1.02rem; line-height:1.85; border-radius:0 12px 12px 0; box-shadow:0 4px 20px rgba(0,0,0,0.06); margin:0; position:relative;">
+            <span style="position:absolute; top:16px; left:20px; font-size:4rem; color:#27ae60; opacity:0.15; line-height:1; font-family:serif;">"</span>
+            <p style="font-size:0.96rem; line-height:1.9; color:#333; margin:0 0 20px; position:relative; z-index:1;">測量士補の資格費用を全額サポートしてもらい、取得できました。<wbr>3Dスキャナーで現場を測るたびに「すごい時代だな」と実感します。地域のインフラに貢献できている実感もあります。</p>
+            <cite style="display:block; font-size:0.84rem; color:#666; font-style:normal; font-weight:700;">— 入社3年目 / 3D測量・点群処理オペレーター（27歳）</cite>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ARCHIVE LIST ===== -->
+    <section style="background:#fff; padding:clamp(60px,8vw,100px) 24px;">
+      <div style="max-width:1180px; margin:0 auto;">
+        <h2 style="font-size:clamp(1.3rem,3vw,1.8rem); font-weight:900; color:#0d1f36; border-left:5px solid #c8332b; padding-left:16px; margin:0 0 48px;">バックナンバー</h2>
+
+        <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:0;">
+          <li style="border-bottom:1px solid #eee;">
+            <a href="#news-5" style="display:flex; align-items:center; gap:16px; padding:20px 8px; text-decoration:none; color:#0d1f36; transition:background 0.2s;" onmouseover="this.style.background='#f7f6f1'" onmouseout="this.style.background='transparent'">
+              <time style="font-size:0.8rem; color:#999; flex-shrink:0; font-weight:600; min-width:80px;">2024.11.22</time>
+              <span style="background:#27ae60; color:#fff; font-size:0.68rem; font-weight:700; padding:2px 8px; border-radius:999px; flex-shrink:0;">施工実績</span>
+              <span style="font-size:0.94rem; font-weight:600; line-height:1.5;">AI土量管理システム導入事例を事業実績ページに追加しました</span>
+            </a>
+          </li>
+          <li style="border-bottom:1px solid #eee;">
+            <a href="#" style="display:flex; align-items:center; gap:16px; padding:20px 8px; text-decoration:none; color:#0d1f36;" onmouseover="this.style.background='#f7f6f1'" onmouseout="this.style.background='transparent'">
+              <time style="font-size:0.8rem; color:#999; flex-shrink:0; font-weight:600; min-width:80px;">2024.10.05</time>
+              </a></li></ul></div></section></main></body></html>
